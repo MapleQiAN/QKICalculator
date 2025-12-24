@@ -1,0 +1,19 @@
+{
+  "name": "乾坤指数记录系统",
+  "version": "1.0.0",
+  "description": "精美的乾坤指数记录和可视化系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["乾坤指数", "可视化", "记录"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "cors": "^2.8.5"
+  }
+}
+
